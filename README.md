@@ -31,7 +31,3 @@ This project demonstrates how to use Kafka with Rust, inspired by the blog post 
 
 - This project is based on [Using Kafka with Rust](https://www.arroyo.dev/blog/using-kafka-with-rust/) by Arroyo.
 - The `server` setup is based on [Confluent cp-all-in-one](https://github.com/confluentinc/cp-all-in-one/tree/8.0.0-post/cp-all-in-one).
-
-## License
-
-See [LICENSE](LICENSE) for details.
